@@ -1,0 +1,122 @@
+[
+ [
+  "aadhaar",
+  "Aadhaar",
+  "आधार कार्ड",
+  "Aadhar Adhar UID"
+ ],
+ [
+  "voter-id",
+  "Voter ID",
+  "मतदाता पहचान पत्र",
+  "Votar vote matdata"
+ ],
+ [
+  "pan",
+  "PAN & Income Tax",
+  "पैन और आयकर",
+  "pan card aykar"
+ ],
+ [
+  "pension",
+  "Pensions",
+  "पेंशन",
+  "pensan vridha vidhwa"
+ ],
+ [
+  "certificate",
+  "UP Certificates",
+  "यूपी प्रमाण पत्र",
+  "praman patra e district"
+ ],
+ [
+  "ration",
+  "Ration Card",
+  "राशन कार्ड",
+  "rashan"
+ ],
+ [
+  "land",
+  "Land & Property",
+  "भूमि और संपत्ति",
+  "bhumi zameen"
+ ],
+ [
+  "driving",
+  "Driving & Vehicles",
+  "लाइसेंस और वाहन",
+  "gaadi gadi DL RC"
+ ],
+ [
+  "passport",
+  "Passport",
+  "पासपोर्ट",
+  "pass port"
+ ],
+ [
+  "farmer",
+  "Farmers",
+  "किसान सेवाएं",
+  "kisan kheti"
+ ],
+ [
+  "health",
+  "Health",
+  "स्वास्थ्य",
+  "swasthya"
+ ],
+ [
+  "education",
+  "Education & Scholarships",
+  "शिक्षा और छात्रवृत्ति",
+  "chatravriti"
+ ],
+ [
+  "jobs",
+  "Employment & Jobs",
+  "रोजगार और नौकरियां",
+  "naukri rojgar"
+ ],
+ [
+  "labour",
+  "EPFO & Labour",
+  "ईपीएफओ और श्रम",
+  "shram mazdoor"
+ ],
+ [
+  "utilities",
+  "Electricity & LPG",
+  "बिजली और गैस",
+  "bijli gas"
+ ],
+ [
+  "banking",
+  "Banking & Payments",
+  "बैंकिंग और भुगतान",
+  "bank bhugtan"
+ ],
+ [
+  "business",
+  "Business Registration",
+  "व्यवसाय पंजीकरण",
+  "vyapar"
+ ],
+ [
+  "police",
+  "Police & Complaints",
+  "पुलिस और शिकायत",
+  "shikayat"
+ ],
+ [
+  "documents",
+  "Digital Documents",
+  "डिजिटल दस्तावेज़",
+  "kagaz"
+ ],
+ [
+  "travel",
+  "Rail Travel",
+  "रेल यात्रा",
+  "train yatra"
+ ]
+]

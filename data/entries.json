@@ -1,0 +1,1262 @@
+[
+ [
+  1,
+  0,
+  "Download e-Aadhaar",
+  "ई-आधार डाउनलोड",
+  "d"
+ ],
+ [
+  2,
+  0,
+  "Update Aadhaar Address",
+  "आधार का पता बदलें",
+  "u"
+ ],
+ [
+  3,
+  0,
+  "Check Aadhaar Update Status",
+  "आधार अपडेट की स्थिति",
+  "s"
+ ],
+ [
+  4,
+  0,
+  "Check Aadhaar Enrolment Status",
+  "नामांकन की स्थिति",
+  "s"
+ ],
+ [
+  5,
+  0,
+  "Order Aadhaar PVC Card",
+  "आधार पीवीसी कार्ड मंगाएं",
+  "a"
+ ],
+ [
+  6,
+  0,
+  "Check PVC Card Order Status",
+  "पीवीसी ऑर्डर की स्थिति",
+  "s"
+ ],
+ [
+  7,
+  0,
+  "Verify Aadhaar Number",
+  "आधार संख्या सत्यापन",
+  "v"
+ ],
+ [
+  8,
+  0,
+  "Verify Mobile Number and Email",
+  "मोबाइल और ईमेल सत्यापन",
+  "v"
+ ],
+ [
+  9,
+  0,
+  "Retrieve Lost Aadhaar Number",
+  "खोई आधार संख्या प्राप्त करें",
+  "l"
+ ],
+ [
+  10,
+  0,
+  "Generate Virtual ID",
+  "वर्चुअल आईडी बनाएं",
+  "a"
+ ],
+ [
+  11,
+  0,
+  "Lock / Unlock Biometrics",
+  "बायोमेट्रिक लॉक या अनलॉक",
+  "u"
+ ],
+ [
+  12,
+  0,
+  "Check Authentication History",
+  "प्रमाणीकरण इतिहास",
+  "s"
+ ],
+ [
+  13,
+  0,
+  "Book Aadhaar Appointment",
+  "आधार अपॉइंटमेंट",
+  "af"
+ ],
+ [
+  14,
+  0,
+  "Locate Aadhaar Enrolment Centre",
+  "नामांकन केंद्र खोजें",
+  "f"
+ ],
+ [
+  15,
+  0,
+  "Aadhaar Document Update",
+  "आधार दस्तावेज़ अपडेट",
+  "u"
+ ],
+ [
+  16,
+  1,
+  "New Voter Registration – Form 6",
+  "नया वोटर पंजीकरण – फॉर्म 6",
+  "ar"
+ ],
+ [
+  17,
+  1,
+  "Overseas Voter Registration – Form 6A",
+  "प्रवासी मतदाता – फॉर्म 6ए",
+  "ar"
+ ],
+ [
+  18,
+  1,
+  "Voter Deletion / Objection – Form 7",
+  "नाम हटाएं या आपत्ति – फॉर्म 7",
+  "u"
+ ],
+ [
+  19,
+  1,
+  "Voter ID Correction – Form 8",
+  "वोटर आईडी सुधार – फॉर्म 8",
+  "u"
+ ],
+ [
+  20,
+  1,
+  "Change Voter Address",
+  "मतदाता पता बदलें",
+  "u"
+ ],
+ [
+  21,
+  1,
+  "Update Voter Photograph",
+  "मतदाता फोटो बदलें",
+  "u"
+ ],
+ [
+  22,
+  1,
+  "Replacement Voter ID",
+  "दूसरी वोटर आईडी प्राप्त करें",
+  "a"
+ ],
+ [
+  23,
+  1,
+  "Download e-EPIC",
+  "ई-एपिक डाउनलोड",
+  "d"
+ ],
+ [
+  24,
+  1,
+  "Track Application Status",
+  "मतदाता आवेदन की स्थिति",
+  "s"
+ ],
+ [
+  25,
+  1,
+  "Search Name in Voter List",
+  "मतदाता सूची में नाम खोजें",
+  "l"
+ ],
+ [
+  26,
+  1,
+  "Download Electoral Roll",
+  "मतदाता सूची डाउनलोड",
+  "d"
+ ],
+ [
+  27,
+  1,
+  "Find Polling Station",
+  "मतदान केंद्र खोजें",
+  "f"
+ ],
+ [
+  28,
+  1,
+  "Find BLO / ERO",
+  "बीएलओ या ईआरओ खोजें",
+  "f"
+ ],
+ [
+  29,
+  1,
+  "Check Election Results",
+  "चुनाव परिणाम",
+  "s"
+ ],
+ [
+  30,
+  1,
+  "Register Election Complaint",
+  "चुनाव शिकायत",
+  "c"
+ ],
+ [
+  31,
+  2,
+  "Apply for New PAN Card",
+  "नया पैन कार्ड आवेदन",
+  "ar"
+ ],
+ [
+  32,
+  2,
+  "PAN Card Correction",
+  "पैन कार्ड सुधार",
+  "u"
+ ],
+ [
+  33,
+  2,
+  "PAN Card Reprint",
+  "पैन कार्ड पुनर्मुद्रण",
+  "a"
+ ],
+ [
+  34,
+  2,
+  "Download e-PAN",
+  "ई-पैन डाउनलोड",
+  "d"
+ ],
+ [
+  35,
+  2,
+  "Check PAN Application Status",
+  "पैन आवेदन की स्थिति",
+  "s"
+ ],
+ [
+  36,
+  2,
+  "Instant e-PAN",
+  "तत्काल ई-पैन",
+  "a"
+ ],
+ [
+  37,
+  2,
+  "Verify PAN",
+  "पैन सत्यापन",
+  "v"
+ ],
+ [
+  38,
+  2,
+  "Link Aadhaar with PAN",
+  "पैन से आधार जोड़ें",
+  "u"
+ ],
+ [
+  39,
+  2,
+  "Check Aadhaar PAN Link Status",
+  "पैन आधार लिंक की स्थिति",
+  "s"
+ ],
+ [
+  40,
+  2,
+  "File Income Tax Return",
+  "आयकर रिटर्न भरें",
+  "a"
+ ],
+ [
+  41,
+  2,
+  "Check Income Tax Refund",
+  "आयकर रिफंड की स्थिति",
+  "s"
+ ],
+ [
+  42,
+  2,
+  "Download Form 26AS",
+  "फॉर्म 26एएस डाउनलोड",
+  "d"
+ ],
+ [
+  43,
+  3,
+  "UP Old Age Pension Application",
+  "यूपी वृद्धावस्था पेंशन आवेदन",
+  "ag"
+ ],
+ [
+  44,
+  3,
+  "UP Widow Pension Application",
+  "यूपी विधवा पेंशन आवेदन",
+  "ag"
+ ],
+ [
+  45,
+  3,
+  "UP Disability Pension Application",
+  "यूपी दिव्यांग पेंशन आवेदन",
+  "ag"
+ ],
+ [
+  46,
+  3,
+  "UP Leprosy Pension Information",
+  "कुष्ठावस्था पेंशन जानकारी",
+  "ig"
+ ],
+ [
+  47,
+  3,
+  "Pension Application Status",
+  "पेंशन आवेदन की स्थिति",
+  "sg"
+ ],
+ [
+  48,
+  3,
+  "Pension Beneficiary List",
+  "पेंशन लाभार्थी सूची",
+  "lg"
+ ],
+ [
+  49,
+  3,
+  "Pension Payment Status",
+  "पेंशन भुगतान की स्थिति",
+  "sg"
+ ],
+ [
+  50,
+  3,
+  "Pension Applicant Login",
+  "पेंशन आवेदक लॉगिन",
+  "l"
+ ],
+ [
+  51,
+  3,
+  "Pension Aadhaar Authentication",
+  "पेंशन आधार प्रमाणीकरण",
+  "v"
+ ],
+ [
+  52,
+  3,
+  "Jeevan Pramaan Life Certificate",
+  "जीवन प्रमाण पत्र",
+  "a"
+ ],
+ [
+  53,
+  3,
+  "Download Digital Life Certificate",
+  "डिजिटल जीवन प्रमाण पत्र डाउनलोड",
+  "d"
+ ],
+ [
+  54,
+  3,
+  "National Social Assistance Programme",
+  "राष्ट्रीय सामाजिक सहायता कार्यक्रम",
+  "ig"
+ ],
+ [
+  55,
+  4,
+  "Income Certificate Application",
+  "आय प्रमाण पत्र आवेदन",
+  "a"
+ ],
+ [
+  56,
+  4,
+  "Caste Certificate Application",
+  "जाति प्रमाण पत्र आवेदन",
+  "a"
+ ],
+ [
+  57,
+  4,
+  "Domicile Certificate Application",
+  "निवास प्रमाण पत्र आवेदन",
+  "a"
+ ],
+ [
+  58,
+  4,
+  "EWS Certificate Information",
+  "ईडब्ल्यूएस प्रमाण पत्र जानकारी",
+  "i"
+ ],
+ [
+  59,
+  4,
+  "Solvency Certificate",
+  "हैसियत प्रमाण पत्र",
+  "a"
+ ],
+ [
+  60,
+  4,
+  "Birth Certificate Services",
+  "जन्म प्रमाण पत्र",
+  "i"
+ ],
+ [
+  61,
+  4,
+  "Death Certificate Services",
+  "मृत्यु प्रमाण पत्र",
+  "i"
+ ],
+ [
+  62,
+  4,
+  "Marriage Registration",
+  "विवाह पंजीकरण",
+  "ar"
+ ],
+ [
+  63,
+  4,
+  "Certificate Verification",
+  "प्रमाण पत्र सत्यापन",
+  "v"
+ ],
+ [
+  64,
+  4,
+  "Application Status",
+  "आवेदन स्थिति",
+  "s"
+ ],
+ [
+  65,
+  4,
+  "Download Approved Certificates",
+  "स्वीकृत प्रमाण पत्र डाउनलोड",
+  "d"
+ ],
+ [
+  66,
+  4,
+  "e-Sathi Citizen Registration",
+  "ई-साथी नागरिक पंजीकरण",
+  "r"
+ ],
+ [
+  67,
+  5,
+  "New Ration Card Application",
+  "नया राशन कार्ड आवेदन",
+  "a"
+ ],
+ [
+  68,
+  5,
+  "Ration Card Eligibility List",
+  "राशन कार्ड पात्रता सूची",
+  "l"
+ ],
+ [
+  69,
+  5,
+  "Search Ration Card Details",
+  "राशन कार्ड विवरण खोजें",
+  "l"
+ ],
+ [
+  70,
+  5,
+  "Ration Card Correction",
+  "राशन कार्ड सुधार",
+  "i"
+ ],
+ [
+  71,
+  5,
+  "Add Family Member",
+  "परिवार का सदस्य जोड़ें",
+  "i"
+ ],
+ [
+  72,
+  5,
+  "Remove Family Member",
+  "सदस्य हटाएं",
+  "i"
+ ],
+ [
+  73,
+  5,
+  "Ration Card e-KYC Information",
+  "राशन ई-केवाईसी जानकारी",
+  "i"
+ ],
+ [
+  74,
+  5,
+  "Ration Distribution Details",
+  "राशन वितरण विवरण",
+  "s"
+ ],
+ [
+  75,
+  5,
+  "Ration Card Complaint",
+  "राशन शिकायत",
+  "c"
+ ],
+ [
+  76,
+  6,
+  "View UP Khatauni",
+  "यूपी खतौनी देखें",
+  "l"
+ ],
+ [
+  77,
+  6,
+  "Search Land Records",
+  "भूमि अभिलेख खोजें",
+  "l"
+ ],
+ [
+  78,
+  6,
+  "Check Khasra Details",
+  "खसरा विवरण",
+  "l"
+ ],
+ [
+  79,
+  6,
+  "View BhuNaksha",
+  "भू नक्शा देखें",
+  "l"
+ ],
+ [
+  80,
+  6,
+  "Property Registration",
+  "संपत्ति पंजीकरण",
+  "ar"
+ ],
+ [
+  81,
+  6,
+  "Property Valuation",
+  "संपत्ति मूल्यांकन",
+  "l"
+ ],
+ [
+  82,
+  6,
+  "Stamp Duty Calculator",
+  "स्टाम्प शुल्क गणना",
+  "l"
+ ],
+ [
+  83,
+  6,
+  "Property Registration Appointment",
+  "रजिस्ट्री अपॉइंटमेंट",
+  "a"
+ ],
+ [
+  84,
+  6,
+  "Check Revenue Court Case",
+  "राजस्व वाद स्थिति",
+  "s"
+ ],
+ [
+  85,
+  6,
+  "Mutation Application Information",
+  "दाखिल खारिज की जानकारी",
+  "i"
+ ],
+ [
+  86,
+  7,
+  "Apply for Learner Licence",
+  "लर्नर लाइसेंस आवेदन",
+  "a"
+ ],
+ [
+  87,
+  7,
+  "Apply for Driving Licence",
+  "ड्राइविंग लाइसेंस आवेदन",
+  "a"
+ ],
+ [
+  88,
+  7,
+  "Driving Licence Renewal",
+  "लाइसेंस नवीनीकरण",
+  "u"
+ ],
+ [
+  89,
+  7,
+  "Duplicate Driving Licence",
+  "डुप्लीकेट लाइसेंस",
+  "a"
+ ],
+ [
+  90,
+  7,
+  "Driving Licence Address Change",
+  "लाइसेंस में पता बदलें",
+  "u"
+ ],
+ [
+  91,
+  7,
+  "Driving Licence Application Status",
+  "लाइसेंस आवेदन स्थिति",
+  "s"
+ ],
+ [
+  92,
+  7,
+  "Book Driving Test Slot",
+  "ड्राइविंग टेस्ट बुकिंग",
+  "a"
+ ],
+ [
+  93,
+  7,
+  "Vehicle Registration Details",
+  "वाहन पंजीकरण विवरण",
+  "l"
+ ],
+ [
+  94,
+  7,
+  "Transfer Vehicle Ownership",
+  "वाहन स्वामित्व परिवर्तन",
+  "u"
+ ],
+ [
+  95,
+  7,
+  "Check Traffic Challan",
+  "चालान देखें",
+  "s"
+ ],
+ [
+  96,
+  7,
+  "Pay Traffic Challan",
+  "चालान भुगतान",
+  "p"
+ ],
+ [
+  97,
+  7,
+  "Check PUC Certificate",
+  "प्रदूषण प्रमाण पत्र जांचें",
+  "v"
+ ],
+ [
+  98,
+  8,
+  "Apply for Fresh Passport",
+  "नया पासपोर्ट आवेदन",
+  "a"
+ ],
+ [
+  99,
+  8,
+  "Passport Reissue",
+  "पासपोर्ट पुनः जारी",
+  "a"
+ ],
+ [
+  100,
+  8,
+  "Passport Appointment",
+  "पासपोर्ट अपॉइंटमेंट",
+  "a"
+ ],
+ [
+  101,
+  8,
+  "Track Passport Application",
+  "पासपोर्ट आवेदन स्थिति",
+  "s"
+ ],
+ [
+  102,
+  8,
+  "Police Clearance Certificate",
+  "पुलिस क्लीयरेंस प्रमाण पत्र",
+  "a"
+ ],
+ [
+  103,
+  8,
+  "Passport Fee Calculator",
+  "पासपोर्ट शुल्क गणना",
+  "l"
+ ],
+ [
+  104,
+  8,
+  "Locate Passport Seva Kendra",
+  "पासपोर्ट सेवा केंद्र खोजें",
+  "f"
+ ],
+ [
+  105,
+  9,
+  "PM Kisan Registration",
+  "पीएम किसान पंजीकरण",
+  "arg"
+ ],
+ [
+  106,
+  9,
+  "PM Kisan Beneficiary Status",
+  "पीएम किसान लाभार्थी स्थिति",
+  "sg"
+ ],
+ [
+  107,
+  9,
+  "PM Kisan Beneficiary List",
+  "पीएम किसान सूची",
+  "lg"
+ ],
+ [
+  108,
+  9,
+  "PM Kisan e-KYC",
+  "पीएम किसान ई-केवाईसी",
+  "ug"
+ ],
+ [
+  109,
+  9,
+  "PM Kisan Registration Status",
+  "पंजीकरण स्थिति",
+  "sg"
+ ],
+ [
+  110,
+  9,
+  "UP Agriculture Registration",
+  "यूपी कृषि पंजीकरण",
+  "ar"
+ ],
+ [
+  111,
+  9,
+  "PM Fasal Bima Yojana",
+  "प्रधानमंत्री फसल बीमा योजना",
+  "ag"
+ ],
+ [
+  112,
+  9,
+  "Kisan Credit Card Information",
+  "किसान क्रेडिट कार्ड जानकारी",
+  "ig"
+ ],
+ [
+  113,
+  9,
+  "Soil Health Card",
+  "मृदा स्वास्थ्य कार्ड",
+  "l"
+ ],
+ [
+  114,
+  10,
+  "Ayushman Card Eligibility",
+  "आयुष्मान पात्रता जांचें",
+  "vg"
+ ],
+ [
+  115,
+  10,
+  "Download Ayushman Card",
+  "आयुष्मान कार्ड डाउनलोड",
+  "dg"
+ ],
+ [
+  116,
+  10,
+  "Ayushman Beneficiary Login",
+  "आयुष्मान लाभार्थी लॉगिन",
+  "l"
+ ],
+ [
+  117,
+  10,
+  "Find Empanelled Hospital",
+  "सूचीबद्ध अस्पताल खोजें",
+  "f"
+ ],
+ [
+  118,
+  10,
+  "Create ABHA Health ID",
+  "आभा आईडी बनाएं",
+  "ar"
+ ],
+ [
+  119,
+  10,
+  "Download ABHA Card",
+  "आभा कार्ड डाउनलोड",
+  "d"
+ ],
+ [
+  120,
+  10,
+  "Online Doctor Consultation",
+  "ऑनलाइन डॉक्टर परामर्श",
+  "a"
+ ],
+ [
+  121,
+  10,
+  "Government Hospital Appointment",
+  "सरकारी अस्पताल अपॉइंटमेंट",
+  "a"
+ ],
+ [
+  122,
+  10,
+  "UDID Disability Card Application",
+  "दिव्यांग यूडीआईडी आवेदन",
+  "a"
+ ],
+ [
+  123,
+  11,
+  "UP Scholarship Registration",
+  "यूपी छात्रवृत्ति पंजीकरण",
+  "arg"
+ ],
+ [
+  124,
+  11,
+  "UP Scholarship Login",
+  "यूपी छात्रवृत्ति लॉगिन",
+  "l"
+ ],
+ [
+  125,
+  11,
+  "UP Scholarship Status",
+  "यूपी छात्रवृत्ति स्थिति",
+  "sg"
+ ],
+ [
+  126,
+  11,
+  "National Scholarship Portal",
+  "राष्ट्रीय छात्रवृत्ति पोर्टल",
+  "g"
+ ],
+ [
+  127,
+  11,
+  "Scholarship OTR Registration",
+  "छात्रवृत्ति ओटीआर पंजीकरण",
+  "rg"
+ ],
+ [
+  128,
+  11,
+  "UP Board Result",
+  "यूपी बोर्ड परिणाम",
+  "s"
+ ],
+ [
+  129,
+  11,
+  "CBSE Result",
+  "सीबीएसई परिणाम",
+  "s"
+ ],
+ [
+  130,
+  11,
+  "Download Digital Marksheet",
+  "डिजिटल अंकपत्र डाउनलोड",
+  "d"
+ ],
+ [
+  131,
+  11,
+  "ABC Academic ID",
+  "एबीसी अकादमिक आईडी",
+  "ar"
+ ],
+ [
+  132,
+  11,
+  "CCS University Student Services",
+  "सीसीएस विश्वविद्यालय छात्र सेवाएं",
+  "l"
+ ],
+ [
+  133,
+  11,
+  "NTA Examination Portal",
+  "एनटीए परीक्षा पोर्टल",
+  "l"
+ ],
+ [
+  134,
+  11,
+  "UGC Services",
+  "यूजीसी सेवाएं",
+  "i"
+ ],
+ [
+  135,
+  12,
+  "National Career Service Registration",
+  "राष्ट्रीय करियर सेवा पंजीकरण",
+  "ar"
+ ],
+ [
+  136,
+  12,
+  "UP Employment Registration",
+  "यूपी रोजगार पंजीकरण",
+  "ar"
+ ],
+ [
+  137,
+  12,
+  "SSC Recruitment",
+  "एसएससी भर्ती",
+  "a"
+ ],
+ [
+  138,
+  12,
+  "UPSC Recruitment",
+  "यूपीएससी भर्ती",
+  "a"
+ ],
+ [
+  139,
+  12,
+  "UPPSC Recruitment",
+  "यूपीपीएससी भर्ती",
+  "a"
+ ],
+ [
+  140,
+  12,
+  "UPSSSC Recruitment",
+  "यूपीएसएसएससी भर्ती",
+  "a"
+ ],
+ [
+  141,
+  12,
+  "Railway Recruitment",
+  "रेलवे भर्ती",
+  "a"
+ ],
+ [
+  142,
+  12,
+  "Apprenticeship Registration",
+  "अप्रेंटिस पंजीकरण",
+  "ar"
+ ],
+ [
+  143,
+  12,
+  "Skill India Courses",
+  "स्किल इंडिया कोर्स",
+  "l"
+ ],
+ [
+  144,
+  13,
+  "EPFO Member Login",
+  "ईपीएफओ सदस्य लॉगिन",
+  "l"
+ ],
+ [
+  145,
+  13,
+  "UAN Activation Guidance",
+  "यूएएन सक्रिय करने की जानकारी",
+  "i"
+ ],
+ [
+  146,
+  13,
+  "Know Your UAN",
+  "यूएएन जानें",
+  "l"
+ ],
+ [
+  147,
+  13,
+  "Download PF Passbook",
+  "पीएफ पासबुक डाउनलोड",
+  "d"
+ ],
+ [
+  148,
+  13,
+  "PF Withdrawal Claim",
+  "पीएफ निकासी दावा",
+  "a"
+ ],
+ [
+  149,
+  13,
+  "Check PF Claim Status",
+  "पीएफ दावा स्थिति",
+  "s"
+ ],
+ [
+  150,
+  13,
+  "PF Transfer",
+  "पीएफ स्थानांतरण",
+  "u"
+ ],
+ [
+  151,
+  13,
+  "EPFO Grievance",
+  "ईपीएफओ शिकायत",
+  "c"
+ ],
+ [
+  152,
+  13,
+  "e-Shram Registration",
+  "ई-श्रम पंजीकरण",
+  "ar"
+ ],
+ [
+  153,
+  13,
+  "Download e-Shram Card",
+  "ई-श्रम कार्ड डाउनलोड",
+  "d"
+ ],
+ [
+  154,
+  13,
+  "UP Labour Card Registration",
+  "यूपी श्रमिक कार्ड पंजीकरण",
+  "ar"
+ ],
+ [
+  155,
+  13,
+  "Labour Card Renewal",
+  "श्रमिक कार्ड नवीनीकरण",
+  "u"
+ ],
+ [
+  156,
+  14,
+  "UP Electricity Bill Check",
+  "यूपी बिजली बिल देखें",
+  "s"
+ ],
+ [
+  157,
+  14,
+  "Electricity Bill Payment",
+  "बिजली बिल भुगतान",
+  "p"
+ ],
+ [
+  158,
+  14,
+  "New Electricity Connection",
+  "नया बिजली कनेक्शन",
+  "a"
+ ],
+ [
+  159,
+  14,
+  "Electricity Complaint",
+  "बिजली शिकायत",
+  "c"
+ ],
+ [
+  160,
+  14,
+  "Electricity Connection Status",
+  "कनेक्शन स्थिति",
+  "s"
+ ],
+ [
+  161,
+  14,
+  "LPG Subsidy Information",
+  "एलपीजी सब्सिडी जानकारी",
+  "i"
+ ],
+ [
+  162,
+  15,
+  "Government Payment Status",
+  "सरकारी भुगतान स्थिति",
+  "s"
+ ],
+ [
+  163,
+  15,
+  "DBT Scheme Information",
+  "डीबीटी योजना जानकारी",
+  "ig"
+ ],
+ [
+  164,
+  15,
+  "RBI Complaint Portal",
+  "आरबीआई शिकायत",
+  "c"
+ ],
+ [
+  165,
+  15,
+  "Unclaimed Bank Deposit Search",
+  "लावारिस बैंक जमा खोजें",
+  "l"
+ ],
+ [
+  166,
+  15,
+  "Jan Dhan Yojana Information",
+  "जन धन योजना जानकारी",
+  "ig"
+ ],
+ [
+  167,
+  16,
+  "Udyam MSME Registration",
+  "उद्यम एमएसएमई पंजीकरण",
+  "ar"
+ ],
+ [
+  168,
+  16,
+  "Verify Udyam Registration",
+  "उद्यम पंजीकरण सत्यापन",
+  "v"
+ ],
+ [
+  169,
+  16,
+  "GST Registration",
+  "जीएसटी पंजीकरण",
+  "ar"
+ ],
+ [
+  170,
+  16,
+  "GST Taxpayer Search",
+  "जीएसटी करदाता खोज",
+  "l"
+ ],
+ [
+  171,
+  16,
+  "FSSAI Registration",
+  "एफएसएसएआई पंजीकरण",
+  "ar"
+ ],
+ [
+  172,
+  17,
+  "UP Police Citizen Services",
+  "यूपी पुलिस नागरिक सेवाएं",
+  "l"
+ ],
+ [
+  173,
+  17,
+  "Cyber Crime Complaint",
+  "साइबर अपराध शिकायत",
+  "c"
+ ],
+ [
+  174,
+  17,
+  "UP Jansunwai Complaint",
+  "यूपी जनसुनवाई शिकायत",
+  "c"
+ ],
+ [
+  175,
+  17,
+  "Central Government Grievance",
+  "केंद्र सरकार शिकायत",
+  "c"
+ ],
+ [
+  176,
+  18,
+  "DigiLocker Login",
+  "डिजिलॉकर लॉगिन",
+  "l"
+ ],
+ [
+  177,
+  18,
+  "UMANG Services",
+  "उमंग सेवाएं",
+  "l"
+ ],
+ [
+  178,
+  18,
+  "Government Scheme Finder",
+  "सरकारी योजना खोजें",
+  "g"
+ ],
+ [
+  179,
+  19,
+  "Railway Ticket Booking",
+  "रेल टिकट बुकिंग",
+  "p"
+ ],
+ [
+  180,
+  19,
+  "Train Running Status",
+  "ट्रेन की वर्तमान स्थिति",
+  "s"
+ ]
+]

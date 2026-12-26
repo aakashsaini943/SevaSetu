@@ -1,0 +1,22 @@
+name: Weekly public link review
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "23 3 * * 1"
+permissions:
+  contents: read
+jobs:
+  review:
+    runs-on: ubuntu-latest
+    timeout-minutes: 55
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - run: node scripts/check.mjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: link-review
+          path: link-check.json
